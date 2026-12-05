@@ -1,4 +1,4 @@
-<img src="images/banner.jpg" alt="Hunger Field Guide" width="100%">
+<img src="images/banner-title.jpg" alt="Hunger Field Guide" width="100%">
 
 A free offline companion for Hunger. It has every item with its value, all the creatures and their drops, maps showing loot, spawns, extracts and quest spots, and a quest journal you can check off. Press F7 in game to see what everything in your inventory is worth.
 
