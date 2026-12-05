@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunger Field Guide: Item Values, Loot Maps, Quests and Price Overlay for Hunger</title>
+<meta name="description" content="Free offline companion app for Hunger. Look up every item's value, find loot on maps of Sarlat Farm, Jacques Bridge, Sombre Forest and Valon Marsh, track quests, check creature drops, and see your inventory's worth in game.">
+<link rel="canonical" href="https://bigboi101.github.io/HungerFieldGuide/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hunger Field Guide">
+<meta property="og:title" content="Hunger Field Guide: item values, loot maps, quests and price overlay">
+<meta property="og:description" content="Free offline companion app for Hunger: every item's value, loot maps, quest journal, creature drops, and prices on your inventory in game.">
+<meta property="og:url" content="https://bigboi101.github.io/HungerFieldGuide/">
+<meta property="og:image" content="https://bigboi101.github.io/HungerFieldGuide/images/banner-title.jpg">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hunger Field Guide">
+<meta name="twitter:description" content="Free offline companion app for Hunger: item values, loot maps, quests, creature drops and an in-game price overlay.">
+<meta name="twitter:image" content="https://bigboi101.github.io/HungerFieldGuide/images/banner-title.jpg">
+<meta name="theme-color" content="#0b0a09">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Hunger Field Guide",
+  "description": "Free offline companion app for the game Hunger: item values, loot maps, quest journal, creature drops and an in-game inventory price overlay.",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+  "softwareVersion": "1.0.0",
+  "url": "https://bigboi101.github.io/HungerFieldGuide/",
+  "downloadUrl": "https://github.com/BigBoi101/HungerFieldGuide/releases/latest",
+  "screenshot": [
+    "https://bigboi101.github.io/HungerFieldGuide/images/items.jpg",
+    "https://bigboi101.github.io/HungerFieldGuide/images/maps.jpg",
+    "https://bigboi101.github.io/HungerFieldGuide/images/quests.jpg",
+    "https://bigboi101.github.io/HungerFieldGuide/images/creatures.jpg"
+  ],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "BigBoi101", "url": "https://github.com/BigBoi101" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is the Hunger Field Guide free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is free to download and use, and it works offline." } },
+    { "@type": "Question", "name": "How does the price overlay work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Press F7 in game. The guide looks at the screen the way a screenshot does, recognises the items in your inventory, stash or loot window, and shows each stack's value and a total. It does not hook into, inject into or read the game, and it never saves what it sees." } },
+    { "@type": "Question", "name": "Which maps does it cover?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sarlat Farm, Jacques Bridge, Sombre Forest and Valon Marsh, with extracts, player spawns, loot containers, loose loot, pickables, enemy spawners, traps and quest spots." } },
+    { "@type": "Question", "name": "How do I update it?",
+      "acceptedAnswer": { "@type": "Answer", "text": "When a new version is out, the guide asks if you want to update when you start it." } }
+  ]
+}
+</script>
+<style>
+@font-face { font-family: "Fell SC"; src: url("fonts/IMFeENsc28P.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Fell"; src: url("fonts/IMFePIrm28P.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Fell"; font-style: italic; src: url("fonts/IMFePIit28P.ttf") format("truetype"); font-display: swap; }
+:root { --ink: #ebe8df; --muted: #a29f97; --gold: #b8954a; --blood: #8e2a22; --back: #0b0a09; --panel: #131210; --line: #2c2a26; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--ink); font: 19px/1.6 "Fell", Georgia, serif; }
+a { color: var(--gold); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+header img.banner { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+h1, h2, h3 { font-family: "Fell SC", Georgia, serif; font-weight: normal; line-height: 1.2; }
+h1 { font-size: 44px; margin: 40px 0 8px; }
+h2 { font-size: 32px; margin: 56px 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+h3 { font-size: 23px; margin: 0 0 6px; color: var(--gold); }
+.lead { font-size: 22px; color: #d6d2c8; max-width: 820px; }
+.download { display: inline-block; margin: 22px 0 6px; padding: 14px 28px; background: #4a1512; border: 1px solid var(--blood); color: #f3eee4; text-decoration: none; font-family: "Fell SC", Georgia, serif; font-size: 22px; }
+.download:hover { background: #5c1b17; }
+.small { color: var(--muted); font-size: 16px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.feature { background: var(--panel); border: 1px solid var(--line); padding: 20px 22px; }
+.feature p { margin: 0; color: #d6d2c8; }
+figure { margin: 26px 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+figcaption { color: var(--muted); font-style: italic; margin-top: 8px; font-size: 17px; }
+dt { font-family: "Fell SC", Georgia, serif; font-size: 22px; margin-top: 18px; color: var(--ink); }
+dd { margin: 4px 0 0; color: #d6d2c8; }
+footer { margin: 64px 0 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<header><img class="banner" src="images/banner-title.jpg" width="2560" height="800" alt="Hunger Field Guide banner"></header>
+<main class="wrap">
+  <h1>Hunger Field Guide</h1>
+  <p class="lead">A free offline companion app for Hunger. Look up what every item is worth, find loot on the maps, track your quests, check what creatures drop, and press F7 in game to see the value of everything in your inventory.</p>
+  <a class="download" href="https://github.com/BigBoi101/HungerFieldGuide/releases/latest">Download for Windows</a>
+  <p class="small">Free. 64-bit Windows 10 or 11. No install needed: run <code>HungerFieldGuide.exe</code>. It updates itself when a new version is out.</p>
+
+  <h2>What's in it</h2>
+  <div class="features">
+    <section class="feature"><h3>Item values</h3><p>Every item in Hunger with its rarity, gold, silver and copper value, stack size, which creatures drop it and which containers hold it.</p></section>
+    <section class="feature"><h3>Loot maps</h3><p>Maps of Sarlat Farm, Jacques Bridge, Sombre Forest and Valon Marsh with extracts, player spawns, loot containers, loose loot, pickables, enemy spawners and traps. Search an item to see every spot that can have it.</p></section>
+    <section class="feature"><h3>Quest journal</h3><p>All quests from Eloise, Louis, Mr Sweet, Piro and Reynauld with briefings and objectives you can check off, and a Show on map button for each step.</p></section>
+    <section class="feature"><h3>Creature index</h3><p>Health, damage, speed, reach and loot for every creature, from Dregs and Shamblers to the Bloat, Brute and Pale Lady.</p></section>
+    <section class="feature"><h3>Price overlay</h3><p>Press F7 in game and each stack in your inventory, stash or loot window shows its value, with a total for each panel.</p></section>
+    <section class="feature"><h3>Works offline</h3><p>Everything is built in. No account needed, and it works without internet; it only goes online to check for updates.</p></section>
+  </div>
+
+  <h2>Screenshots</h2>
+  <figure><img src="images/items.jpg" width="1320" height="860" loading="lazy" alt="Hunger item value index showing Clockwork Tongs with its value and the containers it is found in"><figcaption>Item index: value, rarity and where each item is found.</figcaption></figure>
+  <figure><img src="images/maps.jpg" width="1320" height="860" loading="lazy" alt="Hunger loot map of Sarlat Farm showing every spot that can hold a Gold Bar"><figcaption>Loot map of Sarlat Farm, searching for Gold Bars.</figcaption></figure>
+  <figure><img src="images/quests.jpg" width="1320" height="860" loading="lazy" alt="Hunger quest journal showing the quest A Lucid Dream with its objectives"><figcaption>Quest journal: check off objectives and jump to them on the map.</figcaption></figure>
+  <figure><img src="images/creatures.jpg" width="1320" height="860" loading="lazy" alt="Hunger creature index showing the Bloat's health, damage and drops"><figcaption>Creature index: stats and drop chances.</figcaption></figure>
+
+  <h2>Questions</h2>
+  <dl>
+    <dt>Is it free?</dt>
+    <dd>Yes. It's free to download and use, and it works offline.</dd>
+    <dt>How does the price overlay work?</dt>
+    <dd>Press F7 in game. The guide looks at the screen the way a screenshot does, recognises the items in your inventory, stash or loot window, and shows each stack's value and a total. It doesn't hook into, inject into or read the game, and it never saves what it sees. Play in windowed or borderless mode on your main monitor.</dd>
+    <dt>Which maps does it cover?</dt>
+    <dd>Sarlat Farm, Jacques Bridge, Sombre Forest and Valon Marsh.</dd>
+    <dt>How do I update it?</dt>
+    <dd>When a new version is out, the guide asks if you want to update when you start it. Keep it somewhere it can write to, like your Desktop or Documents.</dd>
+  </dl>
+
+  <footer>Unofficial fan project. Not affiliated with or endorsed by the developers of Hunger. Hunger and all game art and data belong to their owners. Fonts: IM Fell by Igino Marini (SIL Open Font License). <a href="https://github.com/BigBoi101/HungerFieldGuide">GitHub</a></footer>
+</main>
+</body>
+</html>

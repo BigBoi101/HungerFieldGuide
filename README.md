@@ -1,6 +1,16 @@
 <img src="images/banner-title.jpg" alt="Hunger Field Guide" width="100%">
 
-A free offline companion for Hunger. It has every item with its value, all the creatures and their drops, maps showing loot, spawns, extracts and quest spots, and a quest journal you can check off. Press F7 in game to see what everything in your inventory is worth.
+# Hunger Field Guide
+
+A free offline companion app for Hunger: item values, loot maps, a quest guide, creature drops, and a price overlay for your inventory.
+
+**[Download for Windows](https://github.com/BigBoi101/HungerFieldGuide/releases/latest)** · **[Website](https://bigboi101.github.io/HungerFieldGuide/)**
+
+- **Item values:** every item with its rarity, value, stack size, which creatures drop it and which containers hold it.
+- **Loot maps:** Sarlat Farm, Jacques Bridge, Sombre Forest and Valon Marsh with extracts, spawns, loot containers, loose loot, pickables, enemy spawners, traps and quest spots. Search an item to see every spot that can have it.
+- **Quest guide:** every quest from Eloise, Louis, Mr Sweet, Piro and Reynauld, with objectives you can check off and a Show on map button for each step.
+- **Creature index:** health, damage, speed and drop chances for every creature.
+- **Price overlay:** press F7 in game to see what everything in your inventory, stash or loot window is worth.
 
 <img src="images/items.jpg" alt="Item index with an item's value, stack size and where it's found" width="100%">
 
