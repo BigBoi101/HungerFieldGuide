@@ -1,6 +1,21 @@
-# Hunger Field Guide
+<img src="images/banner.jpg" alt="Hunger Field Guide" width="100%">
 
 A free offline companion for Hunger. It has every item with its value, all the creatures and their drops, maps showing loot, spawns, extracts and quest spots, and a quest journal you can check off. Press F7 in game to see what everything in your inventory is worth.
+
+<img src="images/items.jpg" alt="Item index with an item's value, stack size and where it's found" width="100%">
+
+<table>
+<tr>
+<td><img src="images/maps.jpg" alt="Map of Sarlat Farm with every spot that can hold a Gold Bar"></td>
+<td><img src="images/quests.jpg" alt="Quest journal with objectives and Show on map buttons"></td>
+</tr>
+<tr>
+<td align="center">Search any item to see every spot that can have it</td>
+<td align="center">Check off objectives and jump to them on the map</td>
+</tr>
+</table>
+
+<img src="images/creatures.jpg" alt="Creature index with health, damage and drops" width="100%">
 
 ## Download
 
